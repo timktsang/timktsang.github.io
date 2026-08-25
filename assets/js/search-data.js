@@ -55,6 +55,9 @@ ninja.data = [{
           section: "News",},{id: "news-recruiting-phd-students-for-fall-2027-entry-and-research-assistants-on-a-rolling-basis-i-am-looking-for-a-strong-quantitative-foundation-statistics-mathematics-or-programming-and-independent-scientific-thinking-experience-with-agent-based-modeling-is-a-particular-plus-a-background-in-infectious-diseases-is-not-required-please-email-me-with-your-cv-and-academic-transcript",
           title: 'Recruiting PhD students for Fall 2027 entry, and research assistants on a rolling...',
           description: "",
+          section: "News",},{id: "news-congratulations-to-phd-student-liping-peng-on-publishing-in-nature-communications-multi-source-agent-based-modeling-to-optimize-influenza-mitigation-strategies-in-hong-kong",
+          title: 'Congratulations to PhD student Liping Peng on publishing in Nature Communications: “Multi-source agent-based...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
