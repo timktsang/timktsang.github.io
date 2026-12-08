@@ -4,6 +4,17 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
-  - timktsang/hhdynamics
-  - timktsang/seroreconstruct
-  - timktsang/ImmuPop
+  - repo: timktsang/hhdynamics
+    description: R package for fitting household transmission models to case-ascertain household studies
+    language: R
+    language_color: "#198CE7"
+  - repo: timktsang/seroreconstruct
+    description: R package for statistical inference to reconstruct individual antibody dynamics to identify infections
+    language: R
+    language_color: "#198CE7"
+  - repo: timktsang/ImmuPop
+    description: Estimate population immunity from individual antibody titers — R package with interactive Shiny web app
+    language: R
+    language_color: "#198CE7"
+    homepage: https://timktsang.shinyapps.io/ImmuPop/
+    homepage_label: Shiny App
